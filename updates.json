@@ -9,11 +9,11 @@
   },
   "vpn": {
     "package": "com.myvpn.client",
-    "versionCode": 2,
-    "versionName": "1.1",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleVPN-1.1.apk",
-    "sha256": "30401d2e59474ea40592ff1085743e1b428f839f3d21a68d70929f2739e3ea40",
-    "notes": "Stays on Protected when you leave the app and come back."
+    "versionCode": 3,
+    "versionName": "1.2",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleVPN-1.2.apk",
+    "sha256": "7b05d515b3959a0ce00a415036815972dada9421ce1cf7d66ac78f10681dbfcb",
+    "notes": "The app now tells you when a new version is out."
   },
   "cleaner": {
     "package": "uk.thistle.cleaner",
