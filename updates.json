@@ -1,11 +1,11 @@
 {
   "tv": {
     "package": "uk.thistle.tv",
-    "versionCode": 4,
-    "versionName": "1.3",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.3.apk",
-    "sha256": "2ea161d3efece798fc26daa12ac43569c8bb73631aeb999a2d0b57ebdd97aa6f",
-    "notes": "Favourites for films and series, Pretty in Pink theme, phone picture upload fix."
+    "versionCode": 5,
+    "versionName": "1.4",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.4.apk",
+    "sha256": "ec3a9908cc663490fe333004f2d55fd89b5f0a24f1cab9e34f6a5fe07dfbf3d5",
+    "notes": "The app now tells you when a new version is out. Check under Settings."
   },
   "vpn": {
     "package": "com.myvpn.client",
