@@ -17,7 +17,7 @@
   },
   "cleaner": {
     "package": "uk.thistle.cleaner",
-    "versionCode": 99,
+    "versionCode": 2,
     "versionName": "1.1",
     "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleCleaner-1.1.apk",
     "sha256": "c007fb594df5d3f59cb92040fe5fcb7c6eac053fc5bfc59a4f73865897bd96ac",
