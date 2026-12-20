@@ -1,11 +1,11 @@
 {
   "tv": {
     "package": "uk.thistle.tv",
-    "versionCode": 5,
-    "versionName": "1.4",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.4.apk",
-    "sha256": "ec3a9908cc663490fe333004f2d55fd89b5f0a24f1cab9e34f6a5fe07dfbf3d5",
-    "notes": "The app now tells you when a new version is out. Check under Settings."
+    "versionCode": 6,
+    "versionName": "1.5",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.5.apk",
+    "sha256": "f09a0ea9759f9cefb2fc7fc3efde3b01b099cd9da8677d4881d645dd95c71209",
+    "notes": "If the app ever closes unexpectedly, it now shows a short report next time so it can be fixed."
   },
   "vpn": {
     "package": "com.myvpn.client",
