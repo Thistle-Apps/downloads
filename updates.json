@@ -9,11 +9,11 @@
   },
   "vpn": {
     "package": "com.myvpn.client",
-    "versionCode": 3,
-    "versionName": "1.2",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleVPN-1.2.apk",
-    "sha256": "7b05d515b3959a0ce00a415036815972dada9421ce1cf7d66ac78f10681dbfcb",
-    "notes": "The app now tells you when a new version is out."
+    "versionCode": 4,
+    "versionName": "1.3",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleVPN-1.3.apk",
+    "sha256": "6255a16e86e619d851ced1c5ed3a1dce264f320ad8e6109fae6e73f4962f1fbc",
+    "notes": "New DNS choice (Cloudflare, Google, Quad9, AdGuard ad-blocking)."
   },
   "cleaner": {
     "package": "uk.thistle.cleaner",
