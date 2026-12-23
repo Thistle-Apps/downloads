@@ -1,11 +1,11 @@
 {
   "tv": {
     "package": "uk.thistle.tv",
-    "versionCode": 6,
-    "versionName": "1.5",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.5.apk",
-    "sha256": "f09a0ea9759f9cefb2fc7fc3efde3b01b099cd9da8677d4881d645dd95c71209",
-    "notes": "If the app ever closes unexpectedly, it now shows a short report next time so it can be fixed."
+    "versionCode": 7,
+    "versionName": "1.6",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.6.apk",
+    "sha256": "cb3aa2fea87fa8d4747163b4da00c4f7bd4567e56d0d47036dc221640f8b3ce3",
+    "notes": "Steadier on older Fire Sticks: Series and Movies now use much less memory. If the app ever closes unexpectedly it shows a short report next time."
   },
   "vpn": {
     "package": "com.myvpn.client",
