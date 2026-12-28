@@ -1,19 +1,19 @@
 {
   "tv": {
     "package": "uk.thistle.tv",
-    "versionCode": 7,
-    "versionName": "1.6",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.6.apk",
-    "sha256": "cb3aa2fea87fa8d4747163b4da00c4f7bd4567e56d0d47036dc221640f8b3ce3",
-    "notes": "Steadier on older Fire Sticks: Series and Movies now use much less memory. If the app ever closes unexpectedly it shows a short report next time."
+    "versionCode": 13,
+    "versionName": "1.7",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.7.apk",
+    "sha256": "875740f80dffa3c71703854d69c3297cbf2f795bde179aaf2fa7ba2d851ab0f9",
+    "notes": "Back up and restore your favourites and place in films and series using your phone (Settings > Back up & restore). Tidier subtitle list. Back hides the player controls first. Smaller fixes to the home screen and episode lists."
   },
   "vpn": {
     "package": "com.myvpn.client",
-    "versionCode": 5,
-    "versionName": "1.4",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleVPN-1.4.apk",
-    "sha256": "6e543937789cbf6f8a17b1e9a1433b47c479a34b7e53aad9c152271c6fbceb16",
-    "notes": "If the app ever closes unexpectedly it now shows a short problem report next time, so we can fix it."
+    "versionCode": 6,
+    "versionName": "1.5",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleVPN-1.5.apk",
+    "sha256": "58f8e63c2e540aba4cea4faf2af5cfdb2cba2bbbf68f761be5f4a34c0dae88d7",
+    "notes": "Fixes the app closing after entering a code on older Fire TV Sticks (Android 7). Also shows a short problem report if the app ever closes unexpectedly."
   },
   "cleaner": {
     "package": "uk.thistle.cleaner",
