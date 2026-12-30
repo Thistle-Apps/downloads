@@ -1,11 +1,11 @@
 {
   "tv": {
     "package": "uk.thistle.tv",
-    "versionCode": 13,
-    "versionName": "1.7",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.7.apk",
-    "sha256": "875740f80dffa3c71703854d69c3297cbf2f795bde179aaf2fa7ba2d851ab0f9",
-    "notes": "Back up and restore your favourites and place in films and series using your phone (Settings > Back up & restore). Tidier subtitle list. Back hides the player controls first. Smaller fixes to the home screen and episode lists."
+    "versionCode": 15,
+    "versionName": "1.8.1",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.8.1.apk",
+    "sha256": "e2f0b1c4a6ca7fdbc33f2e5b3f5bdfa98405ef09754ec9d75efbf2f29e1469cb",
+    "notes": "Hold OK on a poster in Continue watching to remove it. Episodes you've watched to the end now get a tick. Smaller fixes."
   },
   "vpn": {
     "package": "com.myvpn.client",
