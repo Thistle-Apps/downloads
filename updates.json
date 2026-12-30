@@ -1,11 +1,11 @@
 {
   "tv": {
     "package": "uk.thistle.tv",
-    "versionCode": 16,
-    "versionName": "1.8.2",
-    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.8.2.apk",
-    "sha256": "4ce7dbcace34e6fd7c8aa675a58cb3ed088c9ec8c8071ec3cb35f790517cc47f",
-    "notes": "Hold OK on a poster in Continue watching to remove it. Episodes you've watched to the end get a tick. The remote no longer gets lost on film and series pages. Smaller fixes."
+    "versionCode": 17,
+    "versionName": "1.8.3",
+    "url": "https://github.com/Thistle-Apps/downloads/releases/download/current/ThistleTV-1.8.3.apk",
+    "sha256": "78afe4e4b2b8c2ba47430d8c9fd6aa4d0591e465f489d955266356c2d5a72073",
+    "notes": "Hold OK on a poster in Continue watching to remove it. Watched episodes get a tick. The remote no longer gets lost on film and series pages, and rows now scroll so each category heading stays in view. Smaller fixes."
   },
   "vpn": {
     "package": "com.myvpn.client",
